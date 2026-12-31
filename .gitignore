@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[oc]
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# YOLO data, weights & outputs
+data/
+runs/*
+!runs/dataset_preview.jpg
+!runs/detect/
+runs/detect/*
+!runs/detect/plate_yolo11n_e5/
+!runs/detect/plate_yolo11n_e5_eval_test/
+!runs/detect/plate_yolo11n_e5_pred/
+weights/*.pt
+*.cache
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+.runtime_data.yaml
+
+# OS & secrets
+.DS_Store
+Thumbs.db
+.env

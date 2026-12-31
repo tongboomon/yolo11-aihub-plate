@@ -1,0 +1,24 @@
+# AI-Hub 차량번호판인식 YOLO11 설정 (노트북 CPU 5 epoch / imgsz 512)
+
+data: data/data.yaml
+model: weights/yolo11n.pt
+
+# 학습 하이퍼파라미터
+epochs: 5
+imgsz: 512        # 500 -> 32의 배수인 512 자동 매칭
+batch: 8
+patience: 10
+fraction: 1.0
+
+# 실행 환경
+device: auto      # auto(CUDA 있으면 0, 없으면 cpu) | cpu | 0
+workers: 0        # Windows 멀티프로세싱 오류 방지
+threads: 0        # CPU 전용: 0이면 자동 (전체 코어 - 2)
+cache: false
+
+# 결과 저장 위치
+project: runs/detect
+name: plate_yolo11n_e5
+
+# 추론 기본 임계값
+conf: 0.25
